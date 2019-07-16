@@ -52,9 +52,9 @@ CustomAssetUtil.CreateAsset
 <ColorPalette>(selectionPath)
 Once done, you can select the newly created ColorPalette asset and modify any of its public properties. 😁</td>
   </tr>
-![new Scriptable obj](https://github.com/emanisgrand/Palette-Swapping/blob/master/README/Create%20a%20new%20scriptable%20obj.gif)
 </table>
 
+![scriptable](https://github.com/emanisgrand/Palette-Swapping/blob/master/README/Create%20a%20new%20scriptable%20obj.gif)
 
 <table>
   <tr>
