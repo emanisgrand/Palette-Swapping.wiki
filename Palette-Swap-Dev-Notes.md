@@ -120,8 +120,8 @@ EditorGUILayout.EndHorizontal();
 
 
 With the current version of the Editor script I’m writing inside of ColorPalette.cs, we are editing the **EditorGUILayout **to create two columns and populate the palettes.
+https://github.com/emanisgrand/Palette-Swapping/blob/master/image_0.png
 
-![image alt text](image_0.png)
 
 ## Saving Scriptable Object Data
 
@@ -214,8 +214,8 @@ Fixed by using
 Anywhere that the unity editor is referenced. See code for example. It’s pretty obvi.
 
 ## Optimizing the Draw Calls
+https://github.com/emanisgrand/Palette-Swapping/blob/master/image_1.png
 
-![image alt text](image_1.png)
 
 We want to resolve the problem of multiple draw calls for each instance of the same texture. And we will.
 
@@ -239,7 +239,7 @@ Alt+Backspace or something to magic fill from the color selected.
 
 Save for web -> Colors -> 16bit -> Press down to see how many colors you’re at.
 
-![image alt text](image_2.gif)
+![image alt text](https://github.com/emanisgrand/Palette-Swapping/blob/master/image_2.gif)
 
 ## Additional Notes
 
