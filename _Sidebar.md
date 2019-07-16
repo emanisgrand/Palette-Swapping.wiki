@@ -1,1 +1,1 @@
-![PaletteSwapper](https://media.giphy.com/media/MZ356Y3zPlehyHLDj4/giphy.gif)
+🎨  💱
